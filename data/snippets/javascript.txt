@@ -1,0 +1,12 @@
+const doubled = nums.map(n => n * 2);
+
+async function load(url) {
+  const res = await fetch(url);
+  return res.json();
+}
+
+document.querySelector("#btn").addEventListener("click", () => {
+  console.log("clicked");
+});
+
+const total = items.reduce((sum, x) => sum + x.price, 0);

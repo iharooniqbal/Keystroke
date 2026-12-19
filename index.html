@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keystroke: typing trainer for students and programmers</title>
+<meta name="description" content="Timed tests, lessons, code typing and a keyboard map of your weakest keys. Works offline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("keystroke:theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="logo" href="#/">key<span>stroke</span></a>
+<nav class="nav" aria-label="Main"><a href="#/" data-r="test" aria-current="true">Type</a><a href="#/lessons" data-r="lessons" aria-current="false">Lessons</a><a href="#/stats" data-r="stats" aria-current="false">Stats</a></nav>
+<button class="btn sm" id="tg" type="button" aria-label="Switch light and dark theme">Theme</button></header>
+<main id="app"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/util.js"></script>
+<script src="js/rng.js"></script>
+<script src="js/words.js"></script>
+<script src="js/snippets.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/metrics.js"></script>
+<script src="js/texts.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/views.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

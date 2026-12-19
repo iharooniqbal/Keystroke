@@ -1,0 +1,19 @@
+def greet(name):
+    return f"Hello, {name}!"
+
+squares = [n * n for n in range(10)]
+print(squares)
+
+with open("notes.txt") as f:
+    for line in f:
+        print(line.strip())
+
+@app.route("/")
+def home():
+    return "It works"
+
+total = sum(x for x in data if x > 0)
+
+class Counter:
+    def __init__(self):
+        self.count = 0

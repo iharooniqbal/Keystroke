@@ -1,0 +1,1 @@
+{"name":"keystroke","version":"1.0.0","description":"Typing trainer for students and programmers","license":"MIT","scripts":{"test":"node tests/run.js","build":"python build.py"}}
